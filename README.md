@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=andreeby&label=Views&color=c77dff&style=flat-square" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/andreebueno03?label=Followers&style=flat-square&color=00f5d4&labelColor=0d1117" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/andreeby?label=Followers&style=flat-square&color=00f5d4&labelColor=0d1117" alt="Followers"/>
 
 </div>
 
