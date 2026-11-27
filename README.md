@@ -71,7 +71,7 @@ I'm just a girl studying programming who wants to create things that look good a
 
 - [x] Pass my university thesis
 - [ ] Finish my first complete video game
-- [ ] Publish my web portfolio
+- [x] Publish my web portfolio (check andreeby.github.io !)
 - [ ] Contribute to an open source project
 - [ ] Master the fundamentals of JavaScript and C#
 <!-- Mark items with [x] as you complete them. Seeing your progress looks great! -->
