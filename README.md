@@ -1,21 +1,21 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:ff9ee5,50\:c77dff,100:00f5d4&height=200&section=header&text=Hey%20there,%20I](https://capsule-render.vercel.app/api?type=waving\&color=0\:ff9ee5,50\:c77dff,100:00f5d4\&height=200\&section=header\&text=Hey%20there,%20I)'m%20Andree&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=✨%20Welcome%20to%20my%20corner%20of%20the%20internet%20✨&descSize=18&descAlignY=60" width="100%" alt="Header"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:ff9ee5,50\:c77dff,100:00f5d4&height=200&section=header&text=Hey%20there,%20I](https://capsule-render.vercel.app/api?type=waving\&color=0\:ff9ee5,50\:c77dff,100:00f5d4\&height=200\&section=header\&text=Hey%20there,%20I)'m%20Andree&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=✨%20Welcome%20to%20my%20corner%20of%20the%20internet%20✨&descSize=18&descAlignY=60" width="100%" alt="Header"/>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Learning+Python%2C+JavaScript+and+C%23;I+love+web+design+and+game+development;Turning+challenges+into+projects+%F0%9F%A6%A6](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3200\&pause=1000\&color=C77DFF\&center=true\&vCenter=true\&width=600\&lines=Learning+Python%2C+JavaScript+and+C%23;I+love+web+design+and+game+development;Turning+challenges+into+projects+%F0%9F%A6%A6)" alt="Typing SVG"/> \</a>
+<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1000&color=C77DFF&center=true&vCenter=true&width=600&lines=Learning+Python%2C+JavaScript+and+C%23;I+love+web+design+and+game+development;Turning+challenges+into+projects+%F0%9F%A6%A6](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3200\&pause=1000\&color=C77DFF\&center=true\&vCenter=true\&width=600\&lines=Learning+Python%2C+JavaScript+and+C%23;I+love+web+design+and+game+development;Turning+challenges+into+projects+%F0%9F%A6%A6)" alt="Typing SVG"/> \</a>
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=andreeby&label=Views&color=c77dff&style=flat-square](https://komarev.com/ghpvc/?username=andreeby\&label=Views\&color=c77dff\&style=flat-square)" alt="Profile views"/>
-\<img src="[https://img.shields.io/github/followers/andreeby?label=Followers&style=flat-square&color=00f5d4&labelColor=0d1117](https://img.shields.io/github/followers/andreeby?label=Followers\&style=flat-square\&color=00f5d4\&labelColor=0d1117)" alt="Followers"/>
+<img src="[https://komarev.com/ghpvc/?username=andreeby&label=Views&color=c77dff&style=flat-square](https://komarev.com/ghpvc/?username=andreeby\&label=Views\&color=c77dff\&style=flat-square)" alt="Profile views"/>
+<img src="[https://img.shields.io/github/followers/andreeby?label=Followers&style=flat-square&color=00f5d4&labelColor=0d1117](https://img.shields.io/github/followers/andreeby?label=Followers\&style=flat-square\&color=00f5d4\&labelColor=0d1117)" alt="Followers"/>
 
-\</div>
+</div>
 
 ---
 
 ## 👩‍💻 About me
 
-\<img align="right" src="avatar.png" width="250" alt="Andreeby"/>
+<img align="right" src="avatar.png" width="250" alt="Andreeby"/>
 
 I'm just a girl studying programming who wants to create things that look good and work even better. I move between **web design and development** and **game creation**, and I'm drawn to projects that make me think hard (yeah, the ones that give me a little headache 😅).
 
