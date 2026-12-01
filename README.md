@@ -56,12 +56,12 @@ I'm just a girl studying programming who wants to create things that look good a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=andreebueno03&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c77dff&icon_color=00f5d4&text_color=c9d1d9&ring_color=c77dff&count_private=true" height="165" alt="Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreebueno03&layout=compact&hide_border=true&bg_color=0d1117&title_color=c77dff&text_color=c9d1d9&langs_count=6" height="165" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=andreeby&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c77dff&icon_color=00f5d4&text_color=c9d1d9&ring_color=c77dff&count_private=true" height="165" alt="Stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreeby&layout=compact&hide_border=true&bg_color=0d1117&title_color=c77dff&text_color=c9d1d9&langs_count=6" height="165" alt="Top languages"/>
 
-<img src="https://streak-stats.demolab.com?user=andreebueno03&hide_border=true&background=0d1117&ring=c77dff&fire=ff9ee5&currStreakLabel=00f5d4&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" height="165" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=andreeby&hide_border=true&background=0d1117&ring=c77dff&fire=ff9ee5&currStreakLabel=00f5d4&currStreakNum=c9d1d9&sideLabels=c9d1d9&sideNums=c9d1d9&dates=8b949e&stroke=30363d" height="165" alt="Streak"/>
 
-<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=andreebueno03&bg_color=0d1117&color=c77dff&line=00f5d4&point=ff9ee5&area=true&hide_border=true&area_color=c77dff" width="100%" alt="Contribution graph"/> -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=andreeby&bg_color=0d1117&color=c77dff&line=00f5d4&point=ff9ee5&area=true&hide_border=true&area_color=c77dff" width="100%" alt="Contribution graph"/>
 
 </div>
 
