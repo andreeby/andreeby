@@ -74,11 +74,11 @@ I'm just a girl studying programming who wants to create things that look good a
 
 ## 🎯 Goals for this year
 
-- [x] Pass my university thesis
-- [ ] Finish my first complete video game
-- [x] Publish my web portfolio
-- [ ] Contribute to an open source project
-- [ ] Master the fundamentals of JavaScript and C#
+<div align="center">
+
+<img src="assets/goals.svg" width="100%" alt="My goals for this year"/>
+
+</div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
