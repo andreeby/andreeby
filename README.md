@@ -35,16 +35,7 @@ I'm just a girl studying programming who wants to create things that look good a
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-0B1118?style=for-the-badge&logo=python&logoColor=35C7F4" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-0B1118?style=for-the-badge&logo=javascript&logoColor=72C8C7" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/C%23-0B1118?style=for-the-badge&logo=dotnet&logoColor=A855F7" alt="C#"/>
-<img src="https://img.shields.io/badge/HTML5-0B1118?style=for-the-badge&logo=html5&logoColor=22D3A7" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS-0B1118?style=for-the-badge&logo=css&logoColor=35C7F4" alt="CSS"/>
-<img src="https://img.shields.io/badge/Three.js-0B1118?style=for-the-badge&logo=threedotjs&logoColor=F2F7F8" alt="Three.js"/>
-<img src="https://img.shields.io/badge/Vite-0B1118?style=for-the-badge&logo=vite&logoColor=A855F7" alt="Vite"/>
-<img src="https://img.shields.io/badge/Unity-0B1118?style=for-the-badge&logo=unity&logoColor=F2F7F8" alt="Unity"/>
-<img src="https://img.shields.io/badge/Blender-0B1118?style=for-the-badge&logo=blender&logoColor=72C8C7" alt="Blender"/>
-<img src="https://img.shields.io/badge/GitHub-0B1118?style=for-the-badge&logo=github&logoColor=22D3A7" alt="GitHub"/>
+<img src="assets/stack.svg" width="100%" alt="Python, JavaScript, C#, HTML5, CSS, Three.js, Vite, Unity, Blender and GitHub"/>
 
 </div>
 
@@ -66,8 +57,8 @@ I'm just a girl studying programming who wants to create things that look good a
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=andreeby&show_icons=true&icon_color=22D3A7&ring_color=A855F7&count_private=true&bg_color=0B1118&title_color=35C7F4&text_color=F2F7F8&hide_border=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreeby&layout=compact&langs_count=6&bg_color=0B1118&title_color=35C7F4&text_color=F2F7F8&hide_border=true" height="165" alt="Top languages"/>
+<img src="assets/stats.svg" width="49%" alt="GitHub stats"/>
+<img src="assets/languages.svg" width="49%" alt="Top languages"/>
 
 <br/>
 
